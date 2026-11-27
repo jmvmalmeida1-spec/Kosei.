@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050b1b">
+  <meta name="description" content="Kosei — assistente pessoal em desenvolvimento.">
+  <title>Kosei — Assistente pessoal</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="kosei-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="lightning-bg" aria-hidden="true"></div>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-mini"><span class="brand-dot"></span><span>KOSEI</span><small>VERSÃO 1.0</small></div>
+      <button class="icon-button" id="settingsBtn" aria-label="Abrir configurações" title="Configurações">⚙</button>
+    </header>
+
+    <section class="hero" aria-label="Apresentação do Kosei">
+      <div class="hero-image"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">ASSISTENTE PESSOAL</p>
+        <h1>KOSEI<span class="blue-period">.</span></h1>
+        <p class="hero-subtitle">Estou aqui. O que você precisa?</p>
+        <div class="status-line"><span class="status-dot"></span><span id="statusText">Pronto para conversar</span></div>
+      </div>
+    </section>
+
+    <section class="chat-panel" aria-label="Conversa com Kosei">
+      <div class="section-heading"><span>CONVERSA</span><button class="text-button" id="clearChatBtn">Limpar</button></div>
+      <div id="chatMessages" class="messages" aria-live="polite">
+        <article class="message kosei-message"><div class="message-avatar">K</div><div class="bubble"><strong>Kosei</strong><p>Olá. Sou o Kosei, sua primeira versão de assistente. Você pode digitar um comando ou tocar no microfone para falar comigo.</p><time>Agora</time></div></article>
+      </div>
+      <form id="chatForm" class="composer">
+        <input id="messageInput" type="text" autocomplete="off" placeholder="Digite seu comando..." aria-label="Digite seu comando">
+        <button class="send-button" type="submit" aria-label="Enviar mensagem">➤</button>
+      </form>
+      <div class="voice-area">
+        <button id="micButton" class="mic-button" aria-label="Começar a falar"><span class="mic-ring"><span class="mic-symbol">🎙</span></span></button>
+        <p id="micCaption">Toque para falar</p>
+        <p class="voice-note">O reconhecimento de voz depende do navegador e da conexão.</p>
+      </div>
+    </section>
+
+    <section class="quick-grid" aria-label="Atalhos">
+      <button class="quick-card" data-action="actions"><span class="quick-icon">ϟ</span><b>Ações</b><small>Comandos rápidos</small></button>
+      <button class="quick-card" data-action="functions"><span class="quick-icon">▦</span><b>Funções</b><small>O que eu faço</small></button>
+      <button class="quick-card" data-action="memory"><span class="quick-icon">▤</span><b>Memória</b><small>Anotações locais</small></button>
+      <button class="quick-card" data-action="about"><span class="quick-icon">ⓘ</span><b>Sobre</b><small>Versão e limites</small></button>
+    </section>
+
+    <footer class="footer">KOSEI <span>—</span> Sempre pronto para ajudar.</footer>
+  </main>
+
+  <dialog id="infoDialog" class="info-dialog">
+    <div class="dialog-head"><div><p class="eyebrow" id="dialogEyebrow">KOSEI</p><h2 id="dialogTitle">Informações</h2></div><button class="icon-button close-dialog" aria-label="Fechar">×</button></div>
+    <div id="dialogContent" class="dialog-content"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

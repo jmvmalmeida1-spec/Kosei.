@@ -1,0 +1,23 @@
+KOSEI — VERSÃO 1.0 (PROTÓTIPO)
+
+O QUE JÁ FUNCIONA
+- Interface adaptada para celular.
+- Envio de mensagens por texto.
+- Reconhecimento de voz pelo navegador, quando compatível e autorizado.
+- Respostas faladas usando as vozes instaladas no Android.
+- Ajuste de tom e velocidade da voz.
+- Ações de demonstração: abrir YouTube, Google, ChatGPT e fazer pesquisas.
+- Memória local para pequenas anotações.
+- Estrutura PWA para instalação e cache offline depois de hospedado em HTTPS.
+
+IMPORTANTE
+Esta versão ainda NÃO é uma IA conectada a um modelo de linguagem. As respostas são comandos locais de demonstração. Também NÃO possui a palavra de ativação contínua “Ok Kosei” e não controla as configurações do Android. O microfone só é acionado quando a pessoa toca no botão, e o reconhecimento depende do navegador e da conexão.
+
+COMO TESTAR NO ANDROID
+1. Extraia o ZIP para uma pasta.
+2. Para instalar como aplicativo e habilitar o microfone com maior compatibilidade, publique o conteúdo da pasta em um site HTTPS (por exemplo, GitHub Pages).
+3. Abra o endereço publicado no Chrome.
+4. No menu do Chrome, escolha “Adicionar à tela inicial” ou “Instalar app”, se aparecer.
+5. Permita o microfone somente quando quiser testar o botão de voz.
+
+Os arquivos devem permanecer juntos, mantendo a pasta assets e a pasta icons.
